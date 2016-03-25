@@ -39,3 +39,5 @@
     android:icon
     android:label
     android:priority
+
+官方文档：http://developer.android.com/intl/zh-cn/guide/topics/manifest/intent-filter-element.html
