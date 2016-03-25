@@ -1,4 +1,4 @@
-#IntentFilter到底是什么
+
 语法：
 
      <intent-filter android:icon="drawable resource"
