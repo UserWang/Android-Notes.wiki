@@ -42,4 +42,4 @@
      TextView tvIntroduce = (TextView)findViewById(R.id.tv_introduce);
      tvIntroduce.setText(getContext().getString(R.string.introduce, “宋仲基”，“太阳”));
 
-执行结果就是：“我叫宋仲基，来自太阳”。
+执行结果就是：“我的名字叫宋仲基，我来自太阳”。
