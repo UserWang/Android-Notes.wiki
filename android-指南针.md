@@ -1,4 +1,4 @@
-目的：通过指南针应用来学习SensorManager、LocationManger的使用  <br/>
+目的：通过指南针应用来学习SensorManager、LocationManger的使用以及对android 6.0动态权限的适配  <br/>
 
 ###一、通过android的方向传感器获取手机方位
 通过对比前一刻方位和现在手机方位算出手机旋转的角度，然后根据手机实际旋转的角度去旋转指南针的图片。
