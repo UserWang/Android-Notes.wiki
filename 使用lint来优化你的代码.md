@@ -1,3 +1,5 @@
+>原文地址：[Improve Your Code with Lint](https://developer.android.com/studio/write/lint.html#config)
+
 虽然不能测试你的应用程序是否符合你的功能需求，但是lint可以确保你的代码没有结构上的问题。糟糕的代码结构会影响你的应用程序的健壮性和效率，而且让你的代码很难去维护。例如，如果你的xml资源文件中有没有用到的命名空间，它不但占用空间，还会造成无意义的渲染。还有其他问题，比如使用过时的组件或调用targetAPI版本不支持的API，有可能会造成代码运行失败。
 
 ## 综述
