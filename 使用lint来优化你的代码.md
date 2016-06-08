@@ -12,7 +12,7 @@ lint通过检测你的代码来发现潜在的bug或是关于正确性、安全�
 
 图1展示了lint的工作流程。
 
-![图1. lint的代码检查工作流程](https://developer.android.com/images/tools/lint.png)
+![图1. lint的代码检查工作流程](http://img.blog.csdn.net/20160608173240647)
 
 **程序资源文件**
 
