@@ -1,4 +1,4 @@
-虽然不能测试你的应用程序是否符合你的功能需求，但是lint可以确保你的代码没有架构性问题。没有架构的代码会影响你的应用程序的健壮性和效率，而且让你的代码很难去维护。例如，如果你的xml资源文件中有没有用到的命名空间，它不但占用空间，还会造成无意义的渲染。还有其他问题，比如使用过时的组件或调用targetAPI版本不支持的API，有可能会造成代码运行失败。
+虽然不能测试你的应用程序是否符合你的功能需求，但是lint可以确保你的代码没有结构上的问题。糟糕的代码结构会影响你的应用程序的健壮性和效率，而且让你的代码很难去维护。例如，如果你的xml资源文件中有没有用到的命名空间，它不但占用空间，还会造成无意义的渲染。还有其他问题，比如使用过时的组件或调用targetAPI版本不支持的API，有可能会造成代码运行失败。
 
 ## 综述
 
@@ -6,7 +6,7 @@ Android studio 自带的静态代码检查工具Lint能够很容易的帮你识�
 
 lint通过检测你的代码来发现潜在的bug或是关于正确性、安全性、性能、可用性、可访问性以及国际化方面的最优改进。你可以使用命令行或是直接通过android studio 来运行lint。
 
-> 当你使用android studio编译代码的时候，它会运行[ IntelliJ code inspections](https://www.jetbrains.com/help/idea/2016.1/code-inspection.html)来帮你检查代码
+> 注意：当你使用android studio编译代码的时候，额外的[ IntelliJ code inspections](https://www.jetbrains.com/help/idea/2016.1/code-inspection.html)会运行来提升代码检查效率
 
 图1展示了lint的工作流程。
 
