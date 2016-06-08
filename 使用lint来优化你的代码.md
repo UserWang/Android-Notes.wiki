@@ -34,7 +34,7 @@ lint通过检测你的代码来发现潜在的bug或是关于正确性、安全�
 
 当你构建你的app的时候，android studio 会自动运行配置好的lint和IDE检查。IDE检查和lint一起运行IntelliJ 代码检查来提升代码审查的效率。
 
->注意：要查看和修改检查的级别，可以通过 ** File > Settings > Editor > Inspections**来打开支持了检查列表的*Inspection Configuration*页。
+>注意：要查看和修改检查的级别，可以通过 **File > Settings > Editor > Inspections**来打开支持了检查列表的*Inspection Configuration*页。
 
 使用android studio，你可以针对*build.gradle*文件中的一个构建版本或是所有的构建版本来运行lint检查。把*lintOptions*属性添加到build文件的* android *设置中。 这个Gradle构建文件的代码片段显示了如何设置* quiet *选项为 true 和* abortOnError *选项为 false 。
 
