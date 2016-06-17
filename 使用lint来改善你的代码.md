@@ -73,7 +73,7 @@ MissingPrefix 是告诉lint只扫描缺少了命名空间的xml文件。
  
      lint --help
      
- ###lint输出例子
+ ### lint输出例子
  
  下面的例子展示了 Earthquake 项目通过命令行运行lint的控制台输出。
  
