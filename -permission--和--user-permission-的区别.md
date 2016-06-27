@@ -2,7 +2,7 @@
 
 >中文翻译地址：[API指南之应用清单文件](https://github.com/UserWang/Android-Notes/wiki/API%E6%8C%87%E5%8D%97%E4%B9%8B%E5%BA%94%E7%94%A8%E6%B8%85%E5%8D%95%E6%96%87%E4%BB%B6)
 
-####Permission
+####<permission>
 
 	<permission android:description="string resource"
             android:icon="drawable resource"
@@ -13,7 +13,7 @@
                                      "signature" | "signatureOrSystem"] />
 
 
-####User-Permission
+####<user-permission>
 
 	<uses-permission android:name="string"
         android:maxSdkVersion="integer" />
